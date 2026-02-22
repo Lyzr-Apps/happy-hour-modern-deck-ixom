@@ -1,0 +1,55 @@
+{
+  "agent_name": "Happy Hour Discovery Agent",
+  "agent_id": "699b8e07ee4ca13638216a31",
+  "agent_type": "text",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "HappyHourDiscoveryResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "venues": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "venue_name": { "type": "string" },
+                "address": { "type": "string" },
+                "distance_estimate": { "type": "string" },
+                "happy_hour_start": { "type": "string" },
+                "happy_hour_end": { "type": "string" },
+                "deals": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "item": { "type": "string" },
+                      "original_price": { "type": "string" },
+                      "deal_price": { "type": "string" }
+                    },
+                    "required": ["item", "original_price", "deal_price"],
+                    "additionalProperties": false
+                  }
+                },
+                "cuisine_type": { "type": "string" },
+                "vibe_tags": { "type": "array", "items": { "type": "string" } },
+                "is_currently_active": { "type": "boolean" },
+                "description": { "type": "string" }
+              },
+              "required": ["venue_name", "address", "distance_estimate", "happy_hour_start", "happy_hour_end", "deals", "cuisine_type", "vibe_tags", "is_currently_active", "description"],
+              "additionalProperties": false
+            }
+          },
+          "search_summary": { "type": "string" },
+          "total_results": { "type": "number" }
+        },
+        "required": ["venues", "search_summary", "total_results"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "agent_name": "Happy Hour Discovery Agent",
+  "agent_id": "699b8e07ee4ca13638216a31",
+  "description": "Searches the web for nearby restaurants with active happy hour deals based on user's location, cuisine preference, vibe, and deal type filters. Returns structured results with venue name, address, happy hour times, specific deals/pricing, cuisine type, and vibe tags.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "venues": [
+      {
+        "venue_name": "string",
+        "address": "string",
+        "distance_estimate": "string",
+        "happy_hour_start": "string",
+        "happy_hour_end": "string",
+        "deals": [
+          {
+            "item": "string",
+            "original_price": "string",
+            "deal_price": "string"
+          }
+        ],
+        "cuisine_type": "string",
+        "vibe_tags": [
+          "string"
+        ],
+        "is_currently_active": "boolean",
+        "description": "string"
+      }
+    ],
+    "search_summary": "string",
+    "total_results": "number"
+  },
+  "example_response": {
+    "venues": [
+      {
+        "venue_name": "sample string",
+        "address": "sample string",
+        "distance_estimate": "sample string",
+        "happy_hour_start": "sample string",
+        "happy_hour_end": "sample string",
+        "deals": [
+          {
+            "item": "sample string",
+            "original_price": "sample string",
+            "deal_price": "sample string"
+          }
+        ],
+        "cuisine_type": "sample string",
+        "vibe_tags": [
+          "sample string"
+        ],
+        "is_currently_active": false,
+        "description": "sample string"
+      }
+    ],
+    "search_summary": "sample string",
+    "total_results": 0
+  }
+}

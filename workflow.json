@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "happy_hour_discovery_agent",
+      "type": "Agent",
+      "label": "Happy Hour Discovery Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "social_planner_agent",
+      "type": "Agent",
+      "label": "Social Planner Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "happy_hour_discovery_agent"
+    },
+    {
+      "source": "happy_hour_discovery_agent",
+      "target": "social_planner_agent"
+    },
+    {
+      "source": "social_planner_agent",
+      "target": "output_node"
+    }
+  ]
+}

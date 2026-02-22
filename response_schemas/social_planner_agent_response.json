@@ -1,0 +1,38 @@
+{
+  "agent_name": "Social Planner Agent",
+  "agent_id": "699b8e087487a4b9395d2872",
+  "description": "Generates a shareable outing plan for a selected venue including optimal timing suggestions, group invite message, key deal highlights, and logistics summary. Helps groups coordinate and commit to a happy hour spot.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "plan_title": "string",
+    "optimal_arrival_time": "string",
+    "arrival_reasoning": "string",
+    "deal_highlights": [
+      "string"
+    ],
+    "invite_message": "string",
+    "logistics_tips": [
+      "string"
+    ],
+    "estimated_savings": "string",
+    "group_size": "number",
+    "venue_name": "string"
+  },
+  "example_response": {
+    "plan_title": "sample string",
+    "optimal_arrival_time": "sample string",
+    "arrival_reasoning": "sample string",
+    "deal_highlights": [
+      "sample string"
+    ],
+    "invite_message": "sample string",
+    "logistics_tips": [
+      "sample string"
+    ],
+    "estimated_savings": "sample string",
+    "group_size": 0,
+    "venue_name": "sample string"
+  }
+}

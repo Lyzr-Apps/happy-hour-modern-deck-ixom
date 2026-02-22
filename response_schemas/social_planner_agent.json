@@ -1,0 +1,36 @@
+{
+  "agent_name": "Social Planner Agent",
+  "agent_id": "699b8e087487a4b9395d2872",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "SocialPlannerResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "plan_title": { "type": "string" },
+          "optimal_arrival_time": { "type": "string" },
+          "arrival_reasoning": { "type": "string" },
+          "deal_highlights": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "invite_message": { "type": "string" },
+          "logistics_tips": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "estimated_savings": { "type": "string" },
+          "group_size": { "type": "number" },
+          "venue_name": { "type": "string" }
+        },
+        "required": ["plan_title", "optimal_arrival_time", "arrival_reasoning", "deal_highlights", "invite_message", "logistics_tips", "estimated_savings", "group_size", "venue_name"],
+        "additionalProperties": false
+      }
+    }
+  }
+}
